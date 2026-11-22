@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm KALIRAJ K</h1>
 <h3 align="center">Aspiring software & genai engineer</h3>
 
-- 🌱 I’m currently learning **software devolopement**
+- 🌱 Business brand value through **CODE**
 
 - 📫 How to reach me **kalirajofficial06@gmail.com**
 
