@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm KALIRAJ K</h1>
-<h3 align="center">Aspiring software devoloper</h3>
+<h3 align="center">Aspiring software & genai engineer</h3>
 
 - 🌱 I’m currently learning **software devolopement**
 
