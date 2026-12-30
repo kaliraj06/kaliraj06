@@ -99,7 +99,7 @@ Software engineer who constantly learns from mistakes and builds valuable busine
 
 ---
 
-### 💭 Dev Quote
+### 💭 Random Dev Quote
 
 <p align="center">
   <img
