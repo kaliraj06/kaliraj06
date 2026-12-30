@@ -92,7 +92,7 @@ Software engineer who constantly learns from mistakes and builds valuable busine
     <img
       src="https://raw.githubusercontent.com/kaliraj06/kaliraj06/output/github-contribution-grid-snake.svg"
       width="100%"
-      alt="GitHub contribution grid snake animation"
+      alt=""
     />
   </picture>
 </p>
